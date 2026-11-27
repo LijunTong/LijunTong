@@ -5,8 +5,6 @@
 <div align="center">
 
 [![个人站](https://img.shields.io/badge/%E4%B8%AA%E4%BA%BA%E7%AB%99-JtProductsIndex-3FB950?style=flat-square&labelColor=0D1117&logo=astro&logoColor=58A6FF)](https://lijuntong.github.io/JtProductsIndex/)
-[![关注](https://img.shields.io/github/followers/LijunTong?style=flat-square&label=%E5%85%B3%E6%B3%A8&labelColor=0D1117&color=3FB950)](https://github.com/LijunTong?tab=followers)
-[![仓库](https://img.shields.io/badge/%E4%BB%93%E5%BA%93-13-C9D1D9?style=flat-square&labelColor=0D1117)](https://github.com/LijunTong?tab=repositories)
 
 </div>
 
