@@ -52,7 +52,7 @@
     <text x="80" y="144"><tspan fill="#58A6FF" font-weight="600">LijunTong</tspan><tspan fill="#8B949E"> · .NET 桌面端 &amp; Vue 全栈开发者</tspan></text>
 
     <text x="80" y="190"><tspan fill="#3FB950">$ </tspan><tspan fill="#E6EDF3">ls ~/projects</tspan></text>
-    <text x="80" y="222"><tspan fill="#58A6FF">work-station/</tspan><tspan fill="#8B949E">  Something/  </tspan><tspan fill="#58A6FF">git-branch-tool/</tspan><tspan fill="#8B949E">  </tspan><tspan fill="#58A6FF">publish-tools/</tspan></text>
+    <text x="80" y="222"><tspan fill="#58A6FF">Something/</tspan><tspan fill="#8B949E">  </tspan><tspan fill="#58A6FF">LossWeight/</tspan><tspan fill="#8B949E">  </tspan><tspan fill="#58A6FF">git-branch-tool/</tspan><tspan fill="#8B949E">  </tspan><tspan fill="#58A6FF">publish-tools/</tspan></text>
 
     <text x="80" y="268"><tspan fill="#3FB950">$ </tspan><tspan fill="#E6EDF3">cat motto.txt</tspan></text>
     <text x="80" y="300" fill="#C9D1D9">能用工具解决的，绝不动手重复</text>

@@ -14,14 +14,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/LijunTong/work-station">work-station</a></h3>
-<p>本地优先的个人工作台：看板管项目与任务，仪表盘看进度，日报 / 周报 / 月报自动汇总成 Markdown。</p>
-<p><code>C#</code> <code>.NET</code> <code>MIT</code>&nbsp;&nbsp;<img src="https://img.shields.io/github/last-commit/LijunTong/work-station?style=flat-square&label=%E6%9B%B4%E6%96%B0&labelColor=0D1117&color=3FB950" alt="最近提交"/></p>
+<h3><a href="https://github.com/LijunTong/LossWeight">LossWeight · 减肥</a></h3>
+<p>Android 本地减脂应用：算清每日热量预算与蛋白质目标，记饮食、运动、饮水和体重，看 7 日均线而不是单日波动。</p>
+<p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Room</code>&nbsp;&nbsp;<img src="https://img.shields.io/github/last-commit/LijunTong/LossWeight?style=flat-square&label=%E6%9B%B4%E6%96%B0&labelColor=0D1117&color=3FB950" alt="最近提交"/></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LijunTong/Something">Something · 几件事</a></h3>
-<p>天气、待办、日程、邮件、番茄钟、信息流装进同一个仪表盘；内置本机 MCP，Agent 能把计划直接写成待办。</p>
-<p><code>Electron</code> <code>Vue 3</code> <code>TypeScript</code>&nbsp;&nbsp;<img src="https://img.shields.io/github/last-commit/LijunTong/Something?style=flat-square&label=%E6%9B%B4%E6%96%B0&labelColor=0D1117&color=3FB950" alt="最近提交"/></p>
+<p>天气、待办、日程、项目、报告、邮件、番茄钟、信息流装进同一个仪表盘；内置本机 MCP，Agent 能把计划直接写成待办。</p>
+<p><code>Tauri 2</code> <code>Rust</code> <code>Vue 3</code> <code>TypeScript</code>&nbsp;&nbsp;<img src="https://img.shields.io/github/last-commit/LijunTong/Something?style=flat-square&label=%E6%9B%B4%E6%96%B0&labelColor=0D1117&color=3FB950" alt="最近提交"/></p>
 </td>
 </tr>
 <tr>
