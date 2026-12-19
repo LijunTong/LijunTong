@@ -43,7 +43,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,vue,ts,js,nodejs,mysql,redis,git,github,vite,electron&theme=dark&perline=12" alt="技术栈"/>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,vue,ts,js,nodejs,mysql,redis,git,github,vite,rust,kotlin&theme=dark&perline=13" alt="技术栈"/>
 
 </div>
 
